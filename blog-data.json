@@ -1,0 +1,533 @@
+{
+ "blogPosts": [
+  {
+   "slug": "plc-commissioning-checklist",
+   "category": {
+    "label": "PLC & Control Systems",
+    "slug": "plc-control-systems"
+   },
+   "date": "12 June 2025",
+   "readingTime": "6 min read",
+   "title": "A Practical PLC Commissioning Checklist for Machine Builders",
+   "excerpt": "A structured commissioning process helps engineering teams reduce start-up delays, identify integration issues early, and hand over more reliable machines.",
+   "lead": "Commissioning is where software, electrical hardware, mechanical systems, and the real production environment meet. A clear plan makes this stage safer, faster, and easier to document.",
+   "image": "images/plc-commissioning-article.webp",
+   "imageAlt": "Engineer commissioning a PLC control cabinet with a laptop",
+   "sections": [
+    {
+     "title": "Prepare before arriving on site",
+     "paragraphs": [
+      "Confirm the approved electrical drawings, software version, I/O list, network layout, and acceptance criteria. Create a backup of every controller and drive configuration, then agree who is responsible for mechanical, electrical, and process decisions during start-up."
+     ],
+     "bullets": [
+      "Review the latest hardware and software documentation.",
+      "Verify PLC, HMI, drive, and device firmware compatibility.",
+      "Prepare an offline test list and known-issues register."
+     ]
+    },
+    {
+     "title": "Complete I/O and safety checks first",
+     "paragraphs": [
+      "Test field signals in a controlled sequence before enabling automatic operation. Confirm sensor states, actuator direction, analog scaling, communication status, and interlocks. Safety functions must be validated by appropriately qualified personnel against the project requirements."
+     ]
+    },
+    {
+     "title": "Finish with a usable handover",
+     "paragraphs": [
+      "Record final parameter values, close outstanding actions, and store verified backups. Operators and maintenance teams should receive clear guidance on normal operation, alarms, and recovery procedures."
+     ]
+    }
+   ],
+   "quote": "A reliable commissioning process proves each layer independently before the complete machine is asked to run."
+  },
+  {
+   "slug": "structuring-plc-software-for-maintainability",
+   "category": {
+    "label": "PLC & Control Systems",
+    "slug": "plc-control-systems"
+   },
+   "date": "28 May 2025",
+   "readingTime": "7 min read",
+   "title": "Structuring PLC Software for Long-Term Maintainability",
+   "excerpt": "Practical software conventions that make industrial control programs easier to test, diagnose, and extend.",
+   "lead": "Maintainable PLC software is not defined by the number of function blocks it uses. It is defined by how quickly another engineer can understand machine states, trace a fault, and make a safe modification.",
+   "image": "images/bmade-work-02.webp",
+   "imageAlt": "PLC and drive hardware integrated in an industrial control system",
+   "sections": [
+    {
+     "title": "Separate machine behavior from hardware access",
+     "paragraphs": [
+      "Keep raw I/O mapping, device interfaces, machine sequences, and HMI data in clear layers. This reduces coupling and makes simulation or hardware replacement considerably easier."
+     ],
+     "bullets": [
+      "Use consistent names for commands, status, alarms, and permissives.",
+      "Keep sequence transitions explicit and observable.",
+      "Document unusual timing and recovery behavior close to the code."
+     ]
+    },
+    {
+     "title": "Design diagnostics as part of the program",
+     "paragraphs": [
+      "A good control program explains why it cannot continue. Expose the active step, missing conditions, device faults, and operator actions instead of relying on online code monitoring."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hmi-alarm-design-operators-can-use",
+   "category": {
+    "label": "PLC & Control Systems",
+    "slug": "plc-control-systems"
+   },
+   "date": "9 May 2025",
+   "readingTime": "5 min read",
+   "title": "HMI Alarm Design That Operators Can Actually Use",
+   "excerpt": "How clear alarm priorities, messages, and recovery guidance improve response time on the factory floor.",
+   "lead": "An alarm list should help an operator restore production, not simply expose every internal PLC bit. Useful alarms provide context, priority, and a clear next action.",
+   "image": "images/bmade-work-03.webp",
+   "imageAlt": "Industrial operator interface and machine control assembly",
+   "sections": [
+    {
+     "title": "Start with the operator decision",
+     "paragraphs": [
+      "Write alarm messages around the condition the operator can verify. Include the affected equipment and avoid internal tag names that only the programmer understands."
+     ]
+    },
+    {
+     "title": "Control alarm volume",
+     "paragraphs": [
+      "Prioritize conditions that require immediate action and suppress secondary alarms caused by the same root fault. Review alarm history after commissioning to remove noise."
+     ],
+     "bullets": [
+      "Use priorities consistently across the machine.",
+      "Provide reset conditions and recovery guidance.",
+      "Record first-out information for interlock chains."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "factory-acceptance-testing-before-shipment",
+   "category": {
+    "label": "Commissioning & Start-up",
+    "slug": "commissioning-start-up"
+   },
+   "date": "25 April 2025",
+   "readingTime": "6 min read",
+   "title": "Factory Acceptance Testing Before Machine Shipment",
+   "excerpt": "A focused FAT process can expose integration risks before installation time becomes expensive and limited.",
+   "lead": "Factory acceptance testing is most valuable when it verifies complete machine behavior rather than becoming a final demonstration of functions that were tested individually.",
+   "image": "images/bmade-work-01.webp",
+   "imageAlt": "Electrical control panel under development before factory testing",
+   "sections": [
+    {
+     "title": "Define measurable acceptance criteria",
+     "paragraphs": [
+      "Translate the functional specification into observable tests with expected results. Include normal cycles, manual modes, fault recovery, product changeover, and controlled stops."
+     ]
+    },
+    {
+     "title": "Simulate what is not physically available",
+     "paragraphs": [
+      "Use safe simulation interfaces for upstream equipment, downstream handshakes, and process signals. Record every open point with an owner and a required completion date."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "first-power-up-control-system",
+   "category": {
+    "label": "Commissioning & Start-up",
+    "slug": "commissioning-start-up"
+   },
+   "date": "11 April 2025",
+   "readingTime": "5 min read",
+   "title": "First Power-Up: A Controlled Start for New Automation Systems",
+   "excerpt": "A step-by-step approach to energizing a new control system without introducing avoidable risk.",
+   "lead": "The first power-up should be treated as a controlled verification activity. The objective is to confirm installation quality and electrical behavior before software begins commanding equipment.",
+   "image": "images/plc-commissioning-article.webp",
+   "imageAlt": "Engineer verifying industrial automation equipment",
+   "sections": [
+    {
+     "title": "Verify before applying control power",
+     "paragraphs": [
+      "Check protective devices, supply voltages, grounding, polarity, and field wiring against the latest drawings. Disconnect sensitive loads where the project procedure requires it."
+     ]
+    },
+    {
+     "title": "Energize in defined stages",
+     "paragraphs": [
+      "Start with incoming power and control supplies, then add controllers, networks, drives, and field devices in a planned order. Record unexpected current draw, faults, or communication behavior."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "prepare-for-remote-commissioning",
+   "category": {
+    "label": "Commissioning & Start-up",
+    "slug": "commissioning-start-up"
+   },
+   "date": "28 March 2025",
+   "readingTime": "6 min read",
+   "title": "How to Prepare a Machine for Remote Commissioning Support",
+   "excerpt": "The access, documentation, and on-site resources needed to make remote engineering sessions productive.",
+   "lead": "Remote commissioning works best when it supplements capable on-site personnel and a prepared system. Reliable access alone does not replace safe local observation and intervention.",
+   "image": "images/bmade-work-02.webp",
+   "imageAlt": "Industrial equipment prepared for remote engineering support",
+   "sections": [
+    {
+     "title": "Prepare secure technical access",
+     "paragraphs": [
+      "Confirm the approved remote-access method, user permissions, software versions, and backup process before the session. Test connectivity with enough time to solve firewall or account issues."
+     ]
+    },
+    {
+     "title": "Assign an effective on-site contact",
+     "paragraphs": [
+      "The local technician must be able to verify machine conditions, operate isolators, take measurements, and communicate clearly. Agree on a stop rule before testing begins."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "planning-a-legacy-control-panel-upgrade",
+   "category": {
+    "label": "Control Panel Upgrades",
+    "slug": "control-panel-upgrades"
+   },
+   "date": "14 March 2025",
+   "readingTime": "7 min read",
+   "title": "Planning a Legacy Control Panel Upgrade Without Surprises",
+   "excerpt": "A practical assessment process for replacing obsolete controls while preserving important machine behavior.",
+   "lead": "Legacy panel upgrades involve more than exchanging components. Existing drawings, undocumented modifications, field wiring, and operator habits all influence the real scope.",
+   "image": "images/bmade-work-04.webp",
+   "imageAlt": "Industrial process data used to plan a control system upgrade",
+   "sections": [
+    {
+     "title": "Survey the installed system",
+     "paragraphs": [
+      "Record part numbers, spare capacity, network connections, safety circuits, and panel condition. Compare drawings with the physical installation and photograph undocumented changes."
+     ]
+    },
+    {
+     "title": "Plan the transition and rollback",
+     "paragraphs": [
+      "Define the cutover sequence, expected downtime, temporary interfaces, test criteria, and fallback plan. Back up every programmable device before work starts."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "when-to-replace-a-plc",
+   "category": {
+    "label": "Control Panel Upgrades",
+    "slug": "control-panel-upgrades"
+   },
+   "date": "27 February 2025",
+   "readingTime": "5 min read",
+   "title": "When Should You Replace an Obsolete PLC?",
+   "excerpt": "A balanced way to evaluate support risk, spare availability, downtime exposure, and migration cost.",
+   "lead": "Obsolescence alone does not define the right replacement date. The decision should reflect production risk, support capability, available backups, and the cost of an unplanned failure.",
+   "image": "images/bmade-work-01.webp",
+   "imageAlt": "Legacy industrial electronics considered for replacement",
+   "sections": [
+    {
+     "title": "Measure operational exposure",
+     "paragraphs": [
+      "Consider the machine criticality, likely failure modes, available spares, software access, and time required to recover production. A low-cost spare may still carry a high integration risk."
+     ]
+    },
+    {
+     "title": "Choose a migration window deliberately",
+     "paragraphs": [
+      "Coordinate replacement with planned maintenance, mechanical work, or product changes. Use the opportunity to improve documentation and remove unsupported communication interfaces."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "adding-vfds-to-existing-machinery",
+   "category": {
+    "label": "Control Panel Upgrades",
+    "slug": "control-panel-upgrades"
+   },
+   "date": "13 February 2025",
+   "readingTime": "6 min read",
+   "title": "Adding Variable Frequency Drives to Existing Machinery",
+   "excerpt": "Key electrical, mechanical, and control considerations when introducing speed control to an existing motor.",
+   "lead": "A VFD upgrade can improve process control and energy performance, but only when the motor, load, cabling, protection, and control strategy are considered together.",
+   "image": "images/bmade-work-03.webp",
+   "imageAlt": "Industrial drive equipment integrated into existing machinery",
+   "sections": [
+    {
+     "title": "Check the motor and driven load",
+     "paragraphs": [
+      "Confirm motor insulation, cooling at reduced speed, required torque range, and any mechanical speed limits. Review whether the process can safely operate across the proposed range."
+     ]
+    },
+    {
+     "title": "Design the electrical integration",
+     "paragraphs": [
+      "Consider short-circuit protection, EMC, motor cable length, braking requirements, and safe isolation. Define how the PLC will command, monitor, and diagnose the drive."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "next-challenge-water-flow-control-with-vfd-pid",
+   "category": {
+    "label": "PLC & Control Systems",
+    "slug": "plc-control-systems"
+   },
+   "date": "11 February 2025",
+   "readingTime": "1 min read",
+   "title": "Next Challenge: Water Flow Control with VFD & PID",
+   "excerpt": "Time for a new challenge! This project isn’t just about automation—it also requires hydraulic skills.",
+   "lead": "I’ll be connecting water pipes to a 1000L tank and using a pump controlled by a PowerFlex VFD. My Allen-Bradley PLC prototype will manage the system, using a PID controller to regulate water flow with precision.",
+   "image": "images/bmade-work-01.webp",
+   "imageAlt": "PLC control panel prepared for a VFD and PID water flow test",
+   "sections": [],
+   "body": [
+    "This will be a great test of how VFDs, PLCs, and PID tuning can work together to improve flow control. Excited to take on this challenge and see the results!",
+    "Luckily, I have a 7-year-old helper for digging the ditch—let’s see if we can make this a fun team project!"
+   ]
+  },
+  {
+   "slug": "testing-how-plc-vfd-can-improve-mixing-efficiency",
+   "category": {
+    "label": "Energy Efficiency",
+    "slug": "energy-efficiency"
+   },
+   "date": "7 February 2025",
+   "readingTime": "2 min read",
+   "title": "Testing How PLC + VFD can Improve Mixing Efficiency",
+   "excerpt": "I recently ran some tests using my prototype, combining a PLC (Programmable Logic Controller) and a PowerFlex VFD (Variable Frequency Drive) to control a motor for mixing.",
+   "lead": "The goal was simple: see if adjusting motor speed can save energy while still ensuring proper mixing.",
+   "image": "images/bmade-work-04.webp",
+   "imageAlt": "Energy data analysis of a VFD-controlled mixer",
+   "sections": [],
+   "body": [
+    "Here’s what I found:",
+    [
+     "Running the mixer at full speed (100%) used 1.5 kW of power.",
+     "Reducing speed to 60% still provided good mixing but used only 0.5 kW!",
+     "That’s a 66% energy savings!"
+    ],
+    "By using a PLC with a VFD, I was able to automatically adjust the speed based on real-time conditions. Instead of running the motor at full speed all the time, the system fine-tunes the mixing process, using only as much power as needed.",
+    "For biogas plants, this means lower electricity costs, less wear on equipment, and more efficient mixing—leading to better gas production.",
+    "Excited to keep testing and improving!"
+   ]
+  },
+  {
+   "slug": "industrial-iot-without-replacing-the-plc",
+   "category": {
+    "label": "Industrial IoT",
+    "slug": "industrial-iot"
+   },
+   "date": "30 January 2025",
+   "readingTime": "6 min read",
+   "title": "Industrial IoT Without Replacing the Existing PLC",
+   "excerpt": "How edge gateways and read-only integrations can expose useful machine data with limited control-system changes.",
+   "lead": "Many monitoring projects can start with the data already available in the PLC. A carefully isolated edge layer can collect that information without changing the machine control architecture.",
+   "image": "images/industrial-iot-article.webp",
+   "imageAlt": "Industrial IoT gateway connected to automated machinery",
+   "sections": [
+    {
+     "title": "Start with a defined information need",
+     "paragraphs": [
+      "Identify the decisions the data should support before selecting a platform. Useful first signals often include machine state, cycle count, fault code, energy use, and production time."
+     ]
+    },
+    {
+     "title": "Protect the control network",
+     "paragraphs": [
+      "Use approved network segmentation, read-only access where possible, and controlled data paths. Monitoring traffic must never interfere with deterministic machine operation."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "from-zero-to-prototype-building-my-first-automation-system",
+   "category": {
+    "label": "PLC & Control Systems",
+    "slug": "plc-control-systems"
+   },
+   "date": "22 January 2025",
+   "readingTime": "2 min read",
+   "title": "From an Idea to a Working Prototype",
+   "excerpt": "One day, I realized that if I wanted to solve real problems in automation, I needed real-world data—not just numbers on a computer screen.",
+   "lead": "To do that, I had to build a working system. The challenge? I had almost no experience with things like drilling holes, cutting metal, or putting hardware together.",
+   "image": "images/bmade-work-02.webp",
+   "imageAlt": "Allen-Bradley PLC and PowerFlex VFD prototype hardware",
+   "sections": [],
+   "body": [
+    "But I knew it had to be done, so I gave it a try. After some hard work (and a few mistakes along the way), I built a prototype!",
+    "It uses an Allen-Bradley PLC and a PowerFlex VFD to control a motor. I also added an IoT system that logs important data, so I can monitor how it works and find ways to improve it.",
+    "This system will help me develop better solutions for mixing and stirring, making these processes more efficient and reliable. It’s been a hands-on journey, but now I have a tool that can turn ideas into real solutions."
+   ]
+  },
+  {
+   "slug": "useful-machine-monitoring-dashboard",
+   "category": {
+    "label": "Industrial IoT",
+    "slug": "industrial-iot"
+   },
+   "date": "16 January 2025",
+   "readingTime": "5 min read",
+   "title": "What Makes a Machine Monitoring Dashboard Useful?",
+   "excerpt": "A dashboard should reveal losses and trends, not overwhelm users with every available tag.",
+   "lead": "The strongest industrial dashboards are designed around specific operating questions. They combine a small number of trusted measures with enough context to support action.",
+   "image": "images/bmade-blog-hero.webp",
+   "imageAlt": "Automated production line with connected monitoring systems",
+   "sections": [
+    {
+     "title": "Choose measures with owners",
+     "paragraphs": [
+      "Every displayed metric should have a clear definition, data source, and person who can act on it. Avoid calculations that cannot be validated against machine behavior."
+     ]
+    },
+    {
+     "title": "Show context, not isolated numbers",
+     "paragraphs": [
+      "Combine trends with machine state, shift, product, and planned downtime. This prevents normal operating differences from being mistaken for performance problems."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "modbus-tcp-integration-practical-guide",
+   "category": {
+    "label": "Industrial IoT",
+    "slug": "industrial-iot"
+   },
+   "date": "8 January 2025",
+   "readingTime": "7 min read",
+   "title": "A Practical Guide to Modbus TCP Device Integration",
+   "excerpt": "Address mapping, data types, polling, and diagnostics that help avoid common Modbus integration problems.",
+   "lead": "Modbus TCP is simple at the protocol level, but successful integration still depends on exact register documentation, data interpretation, and sensible communication behavior.",
+   "image": "images/industrial-iot-article.webp",
+   "imageAlt": "Electronic control hardware used for industrial communication",
+   "sections": [
+    {
+     "title": "Confirm the data model",
+     "paragraphs": [
+      "Verify register offsets, function codes, byte order, signed values, scaling, and units. Test a small set of known values before building the complete mapping."
+     ]
+    },
+    {
+     "title": "Design polling and diagnostics",
+     "paragraphs": [
+      "Group reads efficiently, choose intervals appropriate to the process, and expose connection quality. The machine should respond predictably when a device stops communicating."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "finding-hidden-energy-waste-in-machines",
+   "category": {
+    "label": "Energy Efficiency",
+    "slug": "energy-efficiency"
+   },
+   "date": "18 December 2024",
+   "readingTime": "6 min read",
+   "title": "Finding Hidden Energy Waste in Industrial Machines",
+   "excerpt": "Machine-state data can reveal idle operation, unnecessary pressure, and equipment running without production.",
+   "lead": "Energy measurements become more useful when they are connected to machine state. The same power level can be efficient during production and wasteful during an extended idle period.",
+   "image": "images/bmade-work-04.webp",
+   "imageAlt": "Industrial energy infrastructure viewed during efficiency analysis",
+   "sections": [
+    {
+     "title": "Measure energy and operating state together",
+     "paragraphs": [
+      "Capture power, production mode, cycle count, and stop reason on the same timeline. This makes it possible to separate productive demand from avoidable baseline consumption."
+     ]
+    },
+    {
+     "title": "Prioritize repeatable losses",
+     "paragraphs": [
+      "Look for equipment that runs through breaks, long warm-up periods, excessive standby demand, and utilities operating without process need. Verify savings before changing control behavior."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "energy-meter-data-into-plc",
+   "category": {
+    "label": "Energy Efficiency",
+    "slug": "energy-efficiency"
+   },
+   "date": "4 December 2024",
+   "readingTime": "5 min read",
+   "title": "Bringing Energy Meter Data Into the PLC",
+   "excerpt": "Practical choices for communication, scaling, data quality, and operator visibility.",
+   "lead": "Integrating an energy meter can turn a standalone display into information that supports machine diagnostics, production analysis, and automated reporting.",
+   "image": "images/bmade-blog-hero.webp",
+   "imageAlt": "Electrical energy infrastructure monitored by industrial controls",
+   "sections": [
+    {
+     "title": "Select the measurements that matter",
+     "paragraphs": [
+      "Start with active power and cumulative energy, then add current, voltage, power factor, or demand where they support a defined use case. Keep units and scaling explicit."
+     ]
+    },
+    {
+     "title": "Handle communication quality",
+     "paragraphs": [
+      "Timestamp or qualify values, detect stale data, and define what the HMI should show during communication loss. Do not allow invalid measurements to drive automatic decisions."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "control-strategies-for-pumps-and-fans",
+   "category": {
+    "label": "Energy Efficiency",
+    "slug": "energy-efficiency"
+   },
+   "date": "20 November 2024",
+   "readingTime": "7 min read",
+   "title": "Energy-Smart Control Strategies for Pumps and Fans",
+   "excerpt": "Demand-based speed control can reduce wasted energy while maintaining stable process performance.",
+   "lead": "Pumps and fans are strong efficiency candidates when flow demand changes over time. The control strategy must still respect minimum speeds, process stability, and equipment protection.",
+   "image": "images/bmade-work-04.webp",
+   "imageAlt": "Energy generation equipment representing efficient industrial power use",
+   "sections": [
+    {
+     "title": "Control to the process requirement",
+     "paragraphs": [
+      "Use pressure, flow, temperature, or another meaningful process variable instead of fixed speed where the system allows it. Tune control response across the real operating range."
+     ]
+    },
+    {
+     "title": "Protect reliability while saving energy",
+     "paragraphs": [
+      "Define minimum speed, ramp limits, anti-cycling behavior, and fallback modes. Compare energy use against delivered process output to confirm the improvement."
+     ]
+    }
+   ]
+  }
+ ],
+ "blogCategories": [
+  {
+   "label": "PLC & Control Systems",
+   "slug": "plc-control-systems"
+  },
+  {
+   "label": "Commissioning & Start-up",
+   "slug": "commissioning-start-up"
+  },
+  {
+   "label": "Control Panel Upgrades",
+   "slug": "control-panel-upgrades"
+  },
+  {
+   "label": "Industrial IoT",
+   "slug": "industrial-iot"
+  },
+  {
+   "label": "Energy Efficiency",
+   "slug": "energy-efficiency"
+  }
+ ]
+}

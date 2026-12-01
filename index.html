@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMade Controls – strona główna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero{background-image:url('images/bmade-blog-hero.webp')}
+.contact-section{background-image:url('images/industrial-iot-article.webp')}
+.about-visual{isolation:isolate}
+[hidden]{display:none!important}
+.form-actions{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:6px}.form-consent-wrap{display:flex;flex-direction:column;gap:6px;flex:1 1 auto}.form-actions .form-submit{margin-top:0;flex:0 0 auto}
+@media(max-width:760px){.form-actions{flex-direction:column;align-items:stretch}}
+.scope-section .section-index{color:#7d92a3}.scope-section .industries-grid{border:1px solid rgba(255,255,255,.13)}.scope-section .industry-card{border-right:1px solid rgba(255,255,255,.13);border-bottom:1px solid rgba(255,255,255,.13)}
+.contact-form label.field{position:relative}
+.contact-form label.field>span:first-child{position:absolute;top:8px;left:14px;z-index:1;pointer-events:none;color:#5b6b78;font-size:10px;font-weight:800;letter-spacing:.02em}
+.contact-form label.field:has(input,select)>span:first-child{top:26px;transform:translateY(-50%);font-size:13px;font-weight:700;transition:top .18s ease,transform .18s ease,font-size .18s ease}
+.contact-form label.field:has(input:focus,input:not(:placeholder-shown),select:focus,select:valid)>span:first-child{top:8px;transform:none;font-size:10px;font-weight:800}
+.contact-form label.field input,.contact-form label.field select,.contact-form label.field textarea{padding:24px 13px 8px;font-size:13px}
+.contact-form label.field:has(textarea)>span:first-child{top:12px;font-size:13px;font-weight:700}
+.contact-form label.field textarea{padding-top:34px}
+.contact-form label.field select{height:52px;padding-top:20px;padding-bottom:4px}
+.industries-grid.scope-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1100px){.industries-grid.scope-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.industries-grid.scope-grid{grid-template-columns:minmax(0,1fr)}}
+.policy-body h2{font-size:24px!important;margin-top:44px!important}
+.article-body p.post-p{margin:0 0 22px}
+.blog-filter-options a{color:#657887;transition:.2s}.blog-filter-options a:hover{color:var(--navy)}.blog-filter-options a.active{color:var(--navy);background:var(--orange)}
+.preview-note{margin:22px 0 0;color:#83929e;font-size:11px}
+</style>
+</head>
+<body>
+<div class="site-shell">
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="#start" class="logo" aria-label="BMade Controls — home">
+        <span class="logo-mark"><span></span></span>
+        <span class="logo-type"><strong>BMade Controls</strong><small>INDUSTRIAL AUTOMATION ENGINEERING</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#why-us">Why BMade</a>
+        <div class="nav-dropdown">
+          <a href="#blog">Blog <span aria-hidden="true">⌄</span></a>
+          <div class="nav-dropdown-menu" id="blogMenu"></div>
+        </div>
+        <a href="#contact-page">Contact</a>
+        <a href="#contact-page" class="button button-orange nav-cta">Discuss a project <i data-icon="arrow" data-size="18"></i></a>
+      </nav>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="view-home">
+    <section id="start" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>INDUSTRIAL AUTOMATION<br>ENGINEERING FOR<br><em>MACHINE BUILDERS.</em></h1>
+          <p>Practical automation solutions for machine builders and industrial manufacturers. I provide engineering services that help develop reliable machines, modernize existing equipment, and improve production efficiency.</p>
+          <div class="hero-actions">
+            <a href="#services" class="button button-orange">Explore services <i data-icon="arrow" data-size="19"></i></a>
+            <a href="#contact-page" class="button button-outline">Discuss your project</a>
+          </div>
+        </div>
+        <div class="hero-caption">
+          <span>01</span>
+          <p>PLC PROGRAMMING<br>CONTROL SYSTEMS<br>INDUSTRIAL IoT</p>
+        </div>
+      </div>
+      <a href="#services" class="scroll-cue" aria-label="Scroll to services"><span>SCROLL</span><i></i></a>
+    </section>
+
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="heading-row">
+          <div class="section-heading reveal">
+            <h2>Practical automation expertise</h2>
+            <span class="title-accent" aria-hidden="true"></span>
+            <p>From PLC programming and control system design to electrical control panel modifications and energy optimization, I support projects at every stage.</p>
+          </div>
+          <span class="section-index">01 / SERVICES</span>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <section id="expertise" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img class="fill" src="images/plc-commissioning-article.webp" alt="Automation engineer working with industrial machinery">
+          <div class="image-frame"></div>
+          <div class="about-note"><i data-icon="bolt" data-size="21"></i><span>PRACTICAL<br>ENGINEERING</span></div>
+        </div>
+        <div class="about-content reveal">
+          <h2>Practical support from concept to commissioning.</h2>
+          <span class="title-accent" aria-hidden="true"></span>
+          <p class="lead">From PLC programming and control system design to electrical control panel modifications and energy optimization, I support projects at every stage — from concept and development to commissioning and troubleshooting.</p>
+          <ul class="value-list" id="valueList"></ul>
+          <a href="#contact-page" class="button button-orange">Discuss your technical requirements <i data-icon="arrow" data-size="19"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section">
+      <div class="container">
+        <div class="heading-row">
+          <div class="section-heading reveal">
+            <h2>Hands-on automation work</h2>
+            <span class="title-accent" aria-hidden="true"></span>
+            <p>A view into practical control panel development, hardware integration, operator controls, and process data analysis.</p>
+          </div>
+          <span class="section-index">02 / WORK</span>
+        </div>
+        <div class="work-gallery" id="workGallery"></div>
+      </div>
+    </section>
+
+    <section class="section trust-section scope-section">
+      <div class="trust-lines" aria-hidden="true"></div>
+      <div class="container" style="position:relative">
+        <div class="heading-row">
+          <div class="section-heading reveal is-light">
+            <h2>Where Industrial Automation Meets Agri-Performance</h2>
+            <span class="title-accent" aria-hidden="true"></span>
+          </div>
+          <span class="section-index">03 / SCOPE</span>
+        </div>
+        <div class="industries-grid scope-grid" id="scopeGrid"></div>
+      </div>
+    </section>
+
+    <section class="section service-details-section">
+      <div class="container">
+        <div class="heading-row">
+          <div class="section-heading reveal">
+            <h2>Focused engineering support for your project</h2>
+            <span class="title-accent" aria-hidden="true"></span>
+            <p>Each solution is adapted to the technical requirements, existing infrastructure, and practical operating conditions of the application.</p>
+          </div>
+          <span class="section-index">04 / CAPABILITIES</span>
+        </div>
+        <div class="service-details" id="serviceDetails"></div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section trust-section">
+      <div class="trust-lines" aria-hidden="true"></div>
+      <div class="container">
+        <div class="trust-layout">
+          <div class="section-heading reveal is-light">
+            <h2>Flexible Engineering Support for Your Automation Projects</h2>
+            <span class="title-accent" aria-hidden="true"></span>
+            <p>Independent automation engineering support tailored to the needs of machine builders and industrial manufacturers.</p>
+          </div>
+          <div class="trust-grid" id="trustGrid"></div>
+        </div>
+        <p class="trust-summary reveal">Whether you need assistance with a specific PLC program, a control system upgrade, a complete automation design, or commissioning at a customer's site, I can support your team with practical engineering expertise. My goal is to help customers develop better machines, solve technical challenges, and improve industrial processes through reliable automation.</p>
+      </div>
+    </section>
+
+    <section class="partners-section">
+      <div class="container partners-layout reveal">
+        <div><h2>Connected across the automation stack</h2></div>
+        <div class="partner-logos" aria-label="Automation engineering scope">
+          <div class="partner-logo"><span class="partner-symbol symbol-0"></span>PLC &amp; HMI</div>
+          <div class="partner-logo"><span class="partner-symbol symbol-1"></span>CONTROL</div>
+          <div class="partner-logo"><span class="partner-symbol symbol-2"></span>ENERGY</div>
+          <div class="partner-logo"><span class="partner-symbol symbol-3"></span>INDUSTRIAL IoT</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-overlay"></div>
+      <div class="container contact-inner reveal">
+        <div><h2>Have an<br>Automation Project?</h2></div>
+        <div class="contact-copy">
+          <p>Are you developing a new machine, upgrading an existing control system, or looking for additional engineering support? Get in touch to discuss your requirements, project scope, and possible solutions.</p>
+          <div class="contact-actions">
+            <a href="#contact-page" class="button button-orange">Let's discuss your project <i data-icon="arrow" data-size="19"></i></a>
+            <a href="#services" class="button button-outline">Explore our services <i data-icon="arrow" data-size="19"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="view-blog" class="blog-main" hidden>
+    <section class="blog-hero">
+      <div class="blog-hero-overlay"></div>
+      <div class="container blog-hero-inner">
+        <h1>Automation engineering insights.</h1>
+        <span class="title-accent" aria-hidden="true"></span>
+        <p>Practical notes on PLC programming, commissioning, control systems, industrial monitoring, and machine development.</p>
+      </div>
+    </section>
+    <section class="section blog-listing">
+      <div class="container">
+        <div class="blog-filter">
+          <h2>Latest articles</h2>
+          <div class="blog-filter-options" id="blogFilter" aria-label="Filter articles"></div>
+        </div>
+        <div class="blog-results" id="blogResults"></div>
+      </div>
+    </section>
+  </main>
+
+  <main id="view-article" class="blog-main" hidden>
+    <article>
+      <header class="article-hero">
+        <div class="blog-hero-overlay"></div>
+        <div class="container article-hero-inner">
+          <a href="#blog" class="article-back"><span aria-hidden="true">←</span> All articles</a>
+          <div class="article-meta" id="articleMeta"></div>
+          <h1 id="articleTitle"></h1>
+          <span class="title-accent" aria-hidden="true"></span>
+          <p id="articleExcerpt"></p>
+        </div>
+      </header>
+      <div class="container article-layout">
+        <div class="article-body">
+          <div class="article-feature-image"><img class="fill" id="articleImage" src="images/bmade-blog-hero.webp" alt=""></div>
+          <p class="article-lead" id="articleLead"></p>
+          <div id="articleSections"></div>
+          <div class="article-cta">
+            <h3>Need support with your automation project?</h3>
+            <p>BMade Controls provides practical automation engineering support for machine builders and industrial manufacturers.</p>
+            <a href="#contact-page" class="button button-orange">Discuss your project <i data-icon="arrow" data-size="18"></i></a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <main id="view-contact" class="contact-page" hidden>
+    <section class="contact-page-hero">
+      <div class="container contact-page-hero-inner">
+        <span>LET'S TALK</span>
+        <h1>Discuss your automation project.</h1>
+        <p>Share your technical challenge, machine requirements, or commissioning scope. I will review the details and get back to you with the next practical step.</p>
+      </div>
+    </section>
+    <section class="section contact-page-section">
+      <div class="container contact-page-grid">
+        <aside class="contact-info">
+          <span>DIRECT CONTACT</span>
+          <h2>Engineering support starts with a clear conversation.</h2>
+          <p>Available for machine builders, industrial manufacturers, and engineering teams requiring focused automation support.</p>
+          <dl>
+            <div><dt>Email</dt><dd><a href="mailto:kontakt@bmadecontrols.pl">kontakt@bmadecontrols.pl</a></dd></div>
+            <div><dt>Service area</dt><dd>Poland and international projects</dd></div>
+            <div><dt>Support</dt><dd>On-site and remote engineering</dd></div>
+          </dl>
+        </aside>
+        <div class="contact-form-panel">
+          <div id="formWrap">
+            <div class="contact-form-heading">
+              <span>PROJECT ENQUIRY</span>
+              <h2>Tell me what you are working on.</h2>
+              <p>Write a short message and we will contact you as soon as possible! Fields marked with * are required.</p>
+            </div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-grid">
+                <label class="field"><span>Name *</span><input id="f-name" placeholder=" " name="name" autocomplete="name" required><span class="form-error" data-err="name"></span></label>
+                <label class="field"><span>Email *</span><input id="f-email" placeholder=" " name="email" type="email" autocomplete="email" required><span class="form-error" data-err="email"></span></label>
+                <label class="field"><span>Company</span><input id="f-company" placeholder=" " name="company" autocomplete="organization"></label>
+                <label class="field"><span>Phone</span><input id="f-phone" placeholder=" " name="phone" type="tel" autocomplete="tel"></label>
+                <label class="field form-field-full"><span>Project type *</span>
+                  <select id="f-service" name="service" required>
+                    <option disabled selected value=""></option>
+                    <option value="plc">PLC Programming &amp; Commissioning</option>
+                    <option value="panels">Control Panel Modifications &amp; Upgrades</option>
+                    <option value="design">Industrial Control System Design</option>
+                    <option value="energy">Energy Efficiency Optimization</option>
+                    <option value="iot">Industrial IoT &amp; Process Monitoring</option>
+                    <option value="other">Other / Not sure yet</option>
+                  </select><span class="form-error" data-err="service"></span></label>
+                <label class="field form-field-full"><span>Project details *</span><textarea id="f-message" name="message" rows="7" required></textarea><span class="form-error" data-err="message"></span></label>
+                <label class="form-honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+                <div class="form-field-full form-actions">
+                  <div class="form-consent-wrap">
+                    <label class="form-consent"><input id="f-privacy" name="privacy" type="checkbox"><span>I agree that BMade Controls may use these details to respond to my enquiry.</span></label>
+                    <span class="form-error" data-err="privacy"></span>
+                  </div>
+                  <button class="button button-orange form-submit" type="submit">Send project enquiry <span aria-hidden="true">→</span></button>
+                </div>
+              </div>
+              <p class="form-status" id="formStatus" role="alert" hidden></p>
+            </form>
+          </div>
+          <div class="form-success" id="formSuccess" role="status" hidden>
+            <span>Message received</span>
+            <h2>Thank you for getting in touch.</h2>
+            <p>Thank you. Your message has been received. I will respond as soon as possible.</p>
+            <p class="preview-note">Design preview: this form is not connected yet, so nothing was sent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="view-privacy" class="blog-main" hidden>
+    <header class="article-hero">
+      <div class="blog-hero-overlay"></div>
+      <div class="container article-hero-inner">
+        <a href="#start" class="article-back"><span aria-hidden="true">←</span> Home</a>
+        <h1>Privacy Policy</h1>
+        <span class="title-accent" aria-hidden="true"></span>
+        <p>How www.bmadecontrols.com collects, uses and keeps personal data.</p>
+      </div>
+    </header>
+    <div class="container article-layout">
+      <div class="article-body policy-body" id="policyBody"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#start" class="logo" aria-label="BMade Controls — home">
+          <span class="logo-mark"><span></span></span>
+          <span class="logo-type light"><strong>BMade Controls</strong><small>INDUSTRIAL AUTOMATION ENGINEERING</small></span>
+        </a>
+        <p>Practical industrial automation engineering for machine builders and industrial manufacturers.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><i data-icon="linkedin" data-size="18"></i></a>
+          <a href="#" aria-label="Facebook"><i data-icon="facebook" data-size="18"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>Navigation</h3>
+        <a href="#start">Home</a>
+        <a href="#services">Services</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#why-us">Why BMade</a>
+        <a href="#blog">Blog</a>
+      </div>
+      <div class="footer-column">
+        <h3>Services</h3>
+        <a href="#service-1">PLC Programming</a>
+        <a href="#service-2">Control Panel Upgrades</a>
+        <a href="#service-3">Control System Design</a>
+        <a href="#service-4">Energy Optimization</a>
+        <a href="#service-5">Industrial IoT</a>
+      </div>
+      <div class="footer-column contact-details">
+        <h3>Contact</h3>
+        <p>Available for machine builders and industrial manufacturers.</p>
+        <a href="mailto:kontakt@bmadecontrols.pl">kontakt@bmadecontrols.pl</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> BMade Controls. All rights reserved.</span>
+      <a href="#privacy-policy">Privacy policy</a>
+      <span class="back-top">INDUSTRIAL AUTOMATION / EN</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+{
+  const P = {
+    arrow:'<path d="M5 12h14"/><path d="m14 7 5 5-5 5"/>',
+    bolt:'<path d="M13 2 4.5 13H11l-1 9L19.5 11H13l0-9Z"/>',
+    cabinet:'<rect x="5" y="2.5" width="14" height="19" rx="1.5"/><path d="M8.5 6h7M8.5 10h7M8.5 14h4"/><circle cx="15.5" cy="17.5" r="1"/>',
+    check:'<path d="m5 12 4 4L19 6"/>',
+    control:'<path d="M4 5h16M4 12h16M4 19h16"/><circle cx="8" cy="5" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="19" r="2"/>',
+    meter:'<path d="M4 20a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/><path d="M7 18h10"/>',
+    factory:'<path d="M3 21V9l6 3V8l6 3V3h6v18H3Z"/><path d="M7 17h2M13 17h2M18 7h1"/>',
+    layers:'<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/>',
+    shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>',
+    support:'<circle cx="12" cy="12" r="9"/><path d="M8.5 8.5 6 6M15.5 8.5 18 6M8.5 15.5 6 18M15.5 15.5 18 18"/><circle cx="12" cy="12" r="3.5"/>',
+    plc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h2M13 11h2M9 15h6"/><path d="M2 7h3M2 12h3M2 17h3M19 7h3M19 12h3M19 17h3"/>',
+    systemDesign:'<rect x="3" y="4" width="6" height="5" rx="1"/><rect x="15" y="4" width="6" height="5" rx="1"/><rect x="9" y="15" width="6" height="5" rx="1"/><path d="M6 9v3h12V9M12 12v3"/>',
+    efficiency:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="M7 18h10M12 18l4-6"/><path d="m12 3 1.5 3H11l1 3"/>',
+    integration:'<rect x="2.5" y="5" width="7" height="6" rx="1.5"/><rect x="14.5" y="13" width="7" height="6" rx="1.5"/><path d="M9.5 8h3a3 3 0 0 1 3 3v2M14.5 16h-3a3 3 0 0 1-3-3v-2"/><path d="m12.5 5 3 3-3 3M11.5 13l-3 3 3 3"/>',
+    communication:'<path d="M4 4h16v11H9l-5 5V4Z"/><circle cx="8" cy="9.5" r="1"/><circle cx="12" cy="9.5" r="1"/><circle cx="16" cy="9.5" r="1"/><path d="M8 4V2M16 4V2"/>',
+    linkedin:'<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v2"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>',
+    facebook:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/>'
+  };
+  const icon = (n, s = 24) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const $ = (id) => document.getElementById(id);
+
+  const categories = [
+    { label: 'PLC & Control Systems', slug: 'plc-control-systems' },
+    { label: 'Commissioning & Start-up', slug: 'commissioning-start-up' },
+    { label: 'Control Panel Upgrades', slug: 'control-panel-upgrades' },
+    { label: 'Industrial IoT', slug: 'industrial-iot' },
+    { label: 'Energy Efficiency', slug: 'energy-efficiency' }
+  ];
+  const filterOptions = [{ label: 'All articles', slug: 'all' }, ...categories];
+  const blogHash = (slug) => slug === 'all' ? '#blog' : '#blog-' + slug;
+  $('blogMenu').innerHTML = filterOptions.map((c) => `<a href="${blogHash(c.slug)}">${esc(c.label)}</a>`).join('');
+
+  const services = [
+    ['plc','PLC Programming & Commissioning','Develop, integrate, and troubleshoot PLC and HMI software for industrial machines and production systems. From new projects to on-site commissioning and technical support.'],
+    ['cabinet','Control Panel Modifications & Upgrades','Modify, upgrade, and troubleshoot existing electrical control systems to meet new machine requirements and improve reliability.'],
+    ['systemDesign','Industrial Control System Design','Design practical automation architectures, select hardware, and develop control system concepts for new machines and industrial applications.'],
+    ['efficiency','Energy Efficiency Optimization','Monitor energy consumption, analyze machine operation, and identify opportunities to reduce energy waste through automation and data analysis.'],
+    ['factory','Industrial IoT & Process Monitoring','Connect machines and industrial devices to monitoring systems that provide useful data about process performance, equipment status, and energy usage.']
+  ];
+  $('servicesGrid').innerHTML = services.map(([ic, t, x], i) => `
+    <a href="#service-${i + 1}" class="service-card reveal" style="transition-delay:${(i % 3) * 80}ms">
+      <div class="service-top"><span class="service-number">0${i + 1}</span><span class="service-icon">${icon(ic, 28)}</span></div>
+      <div><h3>${esc(t)}</h3><p>${esc(x)}</p></div>
+      <span class="card-link">Explore service ${icon('arrow', 18)}</span>
+    </a>`).join('');
+
+  $('valueList').innerHTML = ['Hands-on electrical engineering experience','Software development expertise','Practical industrial control knowledge']
+    .map((v, i) => `<li><span>0${i + 1}</span><strong>${esc(v)}</strong>${icon('check', 20)}</li>`).join('');
+
+  const work = [
+    ['images/bmade-work-01.webp','Control panel development','ASSEMBLY / WIRING'],
+    ['images/bmade-work-02.webp','PLC and drive integration','AUTOMATION HARDWARE'],
+    ['images/bmade-work-03.webp','Operator control assembly','CONTROL INTERFACE'],
+    ['images/bmade-work-04.webp','Energy data analysis','MONITORING / DATA']
+  ];
+  $('workGallery').innerHTML = work.map(([src, t, l], i) => `
+    <figure class="work-photo work-photo-${i + 1} reveal" style="transition-delay:${i * 80}ms">
+      <img class="fill" src="${src}" alt="${esc(t)}">
+      <figcaption><span>${esc(l)}</span><strong>${esc(t)}</strong><small>0${i + 1}</small></figcaption>
+    </figure>`).join('');
+
+  const details = [
+    ['plc','PLC PROGRAMMING & COMMISSIONING','Reliable Control Software for Industrial Machines',
+      'I provide PLC programming and automation software development for machine builders and industrial manufacturers.',
+      'Whether you are developing a new machine, upgrading an existing system, or troubleshooting a production process, I can help you implement practical and reliable control solutions.',
+      ['PLC software development and modifications','HMI programming and operator interface development','Integration of drives, sensors, actuators, and industrial equipment','Communication between PLCs and third-party devices','Troubleshooting and optimization of existing control programs','On-site commissioning, testing, and start-up support','Remote engineering support where the system allows it'],
+      'For machine builders: flexible engineering support to help you complete projects, overcome programming challenges, and meet commissioning deadlines.'],
+    ['cabinet','CONTROL PANEL MODIFICATIONS & UPGRADES','Modernize Existing Equipment and Extend Its Capabilities',
+      'Industrial machines often need to be adapted to new production requirements, additional equipment, or changing control strategies.',
+      'I help manufacturers and machine builders modify and upgrade existing electrical control systems in a structured and cost-conscious way.',
+      ['PLC and HMI replacement or software upgrades','Modifications to existing electrical control panels','Integration of additional sensors, motors, and actuators','Variable frequency drive (VFD) integration and configuration','Expansion of digital and analog I/O','Industrial communication upgrades and device integration','Troubleshooting of electrical control and automation problems','Support during installation, testing, and commissioning'],
+      'The goal is to extend the capabilities of existing equipment, improve reliability, and minimize unnecessary replacement costs. Every modification is approached with consideration for the existing installation, production requirements, and applicable safety standards.'],
+    ['systemDesign','INDUSTRIAL CONTROL SYSTEM DESIGN','From Technical Requirements to Practical Automation Solutions',
+      'A well-designed control system provides the foundation for reliable machine operation, maintainability, and future expansion.',
+      'I support machine builders and industrial customers in designing automation systems that match their machine requirements, production processes, and available infrastructure.',
+      ['PLC and I/O architecture selection','Electrical control system concepts and hardware selection','Control panel component selection and layout planning','Sensor, actuator, and motor control integration','VFD and motor control solutions','Industrial Ethernet and field communication architecture','Integration with existing machinery and higher-level systems','Technical documentation and engineering support'],
+      'I focus on practical designs that balance functionality, reliability, serviceability, and project cost. Whether you are developing a new machine or expanding an existing production line, I can help turn your technical requirements into an implementable automation solution.'],
+    ['efficiency','ENERGY EFFICIENCY OPTIMIZATION','Improve Industrial Efficiency Through Automation and Data',
+      'Energy consumption is an important part of industrial operating costs. By combining automation engineering, measurement, and data analysis, it is possible to identify inefficiencies.',
+      'I help industrial customers understand their energy consumption and identify opportunities to improve efficiency through automation and monitoring.',
+      ['Energy consumption monitoring and data acquisition','Integration of electrical energy meters and industrial sensors','Monitoring of motors, pumps, fans, and other equipment','Analysis of machine operating patterns and energy usage','Identification of potential energy-saving opportunities','Automation improvements to reduce unnecessary operation','Development of IoT-based monitoring and reporting solutions','Integration of energy data into dashboards and control systems'],
+      'My approach combines practical engineering with data-driven analysis. Recommendations are based on available measurements and actual operating conditions. The objective: help businesses make informed decisions, reduce avoidable energy consumption, and improve production efficiency.'],
+    ['factory','INDUSTRIAL IoT & PROCESS MONITORING','Turn Industrial Data into Useful Information',
+      'Connect industrial equipment with data-driven tools to gain better visibility into machine performance, energy consumption, and production processes.',
+      'I develop and integrate industrial monitoring solutions that collect data from PLCs, sensors, meters, and other equipment, making it available for analysis and reporting.',
+      ['PLC and industrial device data acquisition','Modbus TCP and other industrial communication integrations','IoT gateways and edge data collection','Database integration and historical data logging','Web-based monitoring dashboards','Energy and process performance reporting','Integration of legacy equipment with modern monitoring systems'],
+      'These solutions help manufacturers use existing equipment data without necessarily replacing their current automation infrastructure.']
+  ];
+  $('serviceDetails').innerHTML = details.map(([ic, , t, intro, desc, items, closing], i) => `
+    <article id="service-${i + 1}" class="service-detail reveal">
+      <div class="service-detail-heading">
+        <span class="service-detail-icon">${icon(ic, 30)}</span>
+        <span class="service-number">0${i + 1}</span>
+        <h3>${esc(t)}</h3>
+        <span class="title-accent" aria-hidden="true"></span>
+        <p>${esc(intro)}</p>
+      </div>
+      <div class="service-detail-content">
+        <p>${esc(desc)}</p>
+        <h4>What I offer</h4>
+        <ul>${items.map((it) => `<li>${icon('check', 17)}<span>${esc(it)}</span></li>`).join('')}</ul>
+        <p class="service-closing">${esc(closing)}</p>
+      </div>
+    </article>`).join('');
+
+  const scope = [
+    ['plc', 'PLC Programming', 'Allen Bradley, Siemens, Omron.'],
+    ['control', 'SCADA / HMI', 'FactoryTalk View, Ignition.'],
+    ['integration', 'Machine integration', 'Industrial communication protocols: Ethernet/IP, Modbus TCP.'],
+    ['factory', 'Industry 4.0 / IoT', 'Performance reports and industrial process databases for creating savings.'],
+    ['cabinet', 'Electrical cabinet building', 'This is where the "heart of machines" is placed.'],
+    ['meter', 'Machinery instrumentation', 'In order to control machines we define all the process variables such as motor speed, temperature control, humidity control, pressure, level, and flow rate.']
+  ];
+  $('scopeGrid').innerHTML = scope.map(([ic, t, x], i) => `
+    <div class="industry-card reveal"><span class="industry-icon">${icon(ic, 26)}</span><span class="industry-number">0${i + 1}</span><h3>${esc(t)}</h3><p>${esc(x)}</p></div>`).join('');
+
+  const policy = [
+    ['Who we are', ['Our website address is: www.bmadecontrols.com.']],
+    ['Comments', ["When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor's IP address and browser user agent string to help spam detection.", 'An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.']],
+    ['Media', ['If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.']],
+    ['Cookies', ['If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.', 'If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.', 'When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select "Remember Me", your login will persist for two weeks. If you log out of your account, the login cookies will be removed.', 'If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.']],
+    ['Embedded content from other websites', ['Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.', 'These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.']],
+    ['Who we share your data with', ['If you request a password reset, your IP address will be included in the reset email.']],
+    ['How long we retain your data', ['If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.', 'For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.']],
+    ['What rights you have over your data', ['If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.']],
+    ['Where your data is sent', ['Visitor comments may be checked through an automated spam detection service.']]
+  ];
+  $('policyBody').innerHTML = policy.map(([t, ps]) => `<section><h2>${esc(t)}</h2>${ps.map((x) => `<p>${esc(x)}</p>`).join('')}</section>`).join('');
+
+  const trust = [
+    ['layers','Practical, solution-oriented engineering'],
+    ['support','Flexible support for individual tasks or complete work packages'],
+    ['integration','Integration with existing equipment and control systems'],
+    ['shield','Focus on reliability, maintainability, and production efficiency'],
+    ['communication','Direct technical communication with your engineering team']
+  ];
+  $('trustGrid').innerHTML = trust.map(([ic, t], i) => `
+    <div class="trust-item reveal"><span class="trust-icon">${icon(ic, 27)}</span><span class="trust-number">0${i + 1}</span><h3>${esc(t)}</h3></div>`).join('');
+
+  document.querySelectorAll('i[data-icon]').forEach((el) => { el.outerHTML = icon(el.dataset.icon, +el.dataset.size || 24); });
+  $('year').textContent = new Date().getFullYear();
+
+  const header = $('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const nav = $('nav'), btn = $('menuButton');
+  const setMenu = (open) => {
+    nav.classList.toggle('open', open);
+    btn.classList.toggle('active', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add('visible')), { threshold: 0.12 });
+    reveals.forEach((el) => revealObserver.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add('visible'));
+  }
+
+  /* ---------- Views: home, blog, article, contact ---------- */
+  let posts = [];
+  const views = { home: $('view-home'), blog: $('view-blog'), article: $('view-article'), contact: $('view-contact'), privacy: $('view-privacy') };
+  let currentView = 'home';
+  const show = (name) => { Object.entries(views).forEach(([k, el]) => { el.hidden = k !== name; }); currentView = name; };
+
+  const renderBlog = (slug) => {
+    $('blogFilter').innerHTML = filterOptions.map((c) =>
+      `<a href="${blogHash(c.slug)}" ${c.slug === slug ? 'aria-current="page" ' : ''}class="${c.slug === slug ? 'active' : ''}" style="flex:0 0 auto;padding:10px 16px;border-radius:100px;font-size:10px;font-weight:800;white-space:nowrap">${esc(c.label)}</a>`).join('');
+    const list = slug === 'all' ? posts : posts.filter((p) => p.category.slug === slug);
+    $('blogResults').innerHTML = list.map((p) => `
+      <article class="blog-card">
+        <div class="blog-card-visual"><img class="fill" style="object-fit:cover" src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy"></div>
+        <div class="blog-card-content">
+          <div class="article-meta"><span>${esc(p.category.label)}</span><time>${esc(p.date)}</time><span>${esc(p.readingTime)}</span></div>
+          <h2>${esc(p.title)}</h2>
+          <p>${esc(p.excerpt)}</p>
+          <a href="#article-${esc(p.slug)}" class="button button-orange">Read article ${icon('arrow', 18)}</a>
+        </div>
+      </article>`).join('');
+  };
+
+  const renderArticle = (p) => {
+    $('articleMeta').innerHTML = `<span>${esc(p.category.label)}</span><time>${esc(p.date)}</time><span>${esc(p.readingTime)}</span>`;
+    $('articleTitle').textContent = p.title;
+    $('articleExcerpt').textContent = p.excerpt;
+    $('articleImage').src = p.image;
+    $('articleImage').alt = p.imageAlt;
+    $('articleLead').textContent = p.lead;
+    $('articleSections').innerHTML = p.body ? p.body.map((b) => Array.isArray(b)
+      ? `<ul>${b.map((li) => `<li>${esc(li)}</li>`).join('')}</ul>`
+      : `<p class="post-p">${esc(b)}</p>`).join('') : p.sections.map((s, i) => `
+      <section>
+        <h2>${i + 1}. ${esc(s.title)}</h2>
+        ${s.paragraphs.map((x) => `<p>${esc(x)}</p>`).join('')}
+        ${s.bullets ? `<ul>${s.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+        ${i === 1 && p.quote ? `<blockquote>${esc(p.quote)}</blockquote>` : ''}
+      </section>`).join('');
+    document.title = p.title + ' – BMade Controls';
+  };
+
+  const route = () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    const prev = currentView;
+    if (h === 'blog' || h.startsWith('blog-')) {
+      const slug = h === 'blog' ? 'all' : h.slice(5);
+      renderBlog(categories.some((c) => c.slug === slug) ? slug : 'all');
+      show('blog');
+      document.title = 'Blog – BMade Controls';
+      if (prev !== 'blog') window.scrollTo(0, 0);
+      return;
+    }
+    if (h.startsWith('article-')) {
+      const p = posts.find((x) => x.slug === h.slice(8));
+      if (p) { renderArticle(p); show('article'); window.scrollTo(0, 0); return; }
+      if (posts.length) { location.hash = 'blog'; return; }
+    }
+    if (h === 'privacy-policy') {
+      show('privacy');
+      document.title = 'Privacy Policy – BMade Controls';
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (h === 'contact-page') {
+      show('contact');
+      document.title = 'Contact – BMade Controls';
+      window.scrollTo(0, 0);
+      return;
+    }
+    show('home');
+    document.title = 'BMade Controls – strona główna';
+    const target = h && document.getElementById(h);
+    if (target) { if (prev !== 'home') requestAnimationFrame(() => target.scrollIntoView()); }
+    else if (prev !== 'home') window.scrollTo(0, 0);
+  };
+  window.addEventListener('hashchange', route);
+
+  fetch('blog-data.json').then((r) => r.json()).then((d) => { posts = d.blogPosts || []; route(); }).catch(() => route());
+  route();
+
+  /* ---------- Contact form (client-side validation, as in the original) ---------- */
+  const form = $('contactForm');
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const fields = { name: $('f-name'), email: $('f-email'), service: $('f-service'), message: $('f-message') };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = (el) => el.value.trim();
+    const errors = {};
+    if (v(fields.name).length < 2) errors.name = 'Please enter your name.';
+    if (!emailPattern.test(v(fields.email))) errors.email = 'Enter a valid email address.';
+    if (!fields.service.value) errors.service = 'Select a project type.';
+    if (v(fields.message).length < 20) errors.message = 'Please provide at least 20 characters about your project.';
+    if (!$('f-privacy').checked) errors.privacy = 'Please confirm that BMade Controls may contact you.';
+    form.querySelectorAll('[data-err]').forEach((el) => { el.textContent = errors[el.dataset.err] || ''; });
+    Object.entries(fields).forEach(([k, el]) => el.setAttribute('aria-invalid', String(Boolean(errors[k]))));
+    const status = $('formStatus');
+    if (Object.keys(errors).length) {
+      status.textContent = 'Please review the highlighted fields.';
+      status.hidden = false;
+      return;
+    }
+    status.hidden = true;
+    $('formWrap').hidden = true;
+    $('formSuccess').hidden = false;
+  });
+}
+</script>
+</body>
+</html>
